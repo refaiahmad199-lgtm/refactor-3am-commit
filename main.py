@@ -1,9 +1,9 @@
 import os
 
 TEXT = (
-    "refactor(core): renamed getData2 to fetchDataProperly across 47 files "
-    "at 3am; tests pass, nobody asked, and utils.py somehow lost 200 lines "
-    "I can't explain."
+    "refactor(core): cheerfully renamed getData2 to fetchDataProperly across "
+    "47 files at 3am; tests pass, nobody reviewed it, and utils.py is "
+    "mysteriously exactly 200 lines lighter tonight."
 )
 
 
